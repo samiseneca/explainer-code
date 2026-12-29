@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain code"
+  short_description: "Explore source code through live execution"
+  default_prompt: "Use $explain-code to guide me through this codebase and run a relevant example."

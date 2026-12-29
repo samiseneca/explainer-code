@@ -1,0 +1,7 @@
+{
+  "name": "explain-code-tools",
+  "private": true,
+  "dependencies": {
+    "acorn": "8.15.0"
+  }
+}
